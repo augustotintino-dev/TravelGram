@@ -1,0 +1,7 @@
+Projeto de página de viagens feito nas aulas da Rocketseat.
+
+No figma:
+
+https://www.figma.com/community/file/1360315496868719817/perfil-de-viagens
+
+https://www.figma.com/design/sUFvmvbiLSKuSEFxboO5qL/Perfil-de-viagens--Community-?node-id=0-1&p=f&t=4TwksBDJXhCpVqr1-0
