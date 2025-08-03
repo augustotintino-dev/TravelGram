@@ -3,3 +3,14 @@
   padding: 0;
   box-sizing: border-box;
 }
+:root {
+  --brand-color: #EF5F4C;
+  --background-color: #ffff;
+  --surface-color: #f5f5f5;
+  --skaleton-color: #D9D9D9;
+  --shape-transparency: rgba(255, 255, 255, 0.664);
+}
+body {
+  color: var(--text-color-secondary);
+  background-color: var(--background-color);
+}
